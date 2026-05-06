@@ -1,0 +1,17 @@
+:root {
+  --bg: #fefce8;
+  --panel: #fffbf0;
+  --panel-soft: #fdf4e7;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #1e3a8a;
+  --secondary: #b45309;
+  --accent-gold: #f59e0b;
+  --danger: #dc2626;
+  --border: #e5e7eb;
+  --shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+  --radius: 16px;
+  --book-gold: linear-gradient(135deg, #d97706, #b45309);
+}
+
+/* *(rest of original yellow theme - backup)* */
